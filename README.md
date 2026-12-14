@@ -1,6 +1,6 @@
-# Hi, I'm Yue Chen 👋
+# Hi, I'm Franco 👋
 
-I go by **Franco** here on GitHub. I'm a Software Engineering student at the **University of Malaya** 🇲🇾.
+I'm a Software Engineering student at the **University of Malaya** 🇲🇾.
 
 I'm interested in how technology can help us see, understand, and interact with the world. My interests range from artificial intelligence and computer vision to virtual reality and open-source intelligence (OSINT).
 
