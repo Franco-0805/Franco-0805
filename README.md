@@ -8,7 +8,7 @@ Beyond software engineering, I'm particularly drawn to computational social scie
 
 I believe in democracy, freedom of expression, and the importance of an informed society. I'm interested in how technology, open data, and independent research can contribute to greater transparency and democratic resilience.
 
-## 🔭 Interests & Research
+## 🔭 Interests
 
 - Artificial Intelligence & Computer Vision
 - Virtual Reality & Immersive Computing
