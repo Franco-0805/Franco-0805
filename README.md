@@ -15,19 +15,6 @@ I believe in democracy, freedom of expression, and the importance of an informed
 - **VR & XR:** Unity, OpenXR
 - **Web & Data:** React, Node.js, FastAPI, SQL
 
-## 🔭 Interests
-
-- Artificial Intelligence & Computer Vision
-- Virtual Reality & Immersive Computing
-- Open-Source Intelligence (OSINT)
-- Computational Social Science
-- Cross-Strait Relations & Taiwan Strait Security
-- CCP United Front Work & Political Influence Operations
-- Political Labeling, Red-Tagging & Partisan Narratives in Taiwan
-- Electoral Modeling & Political Network Analysis
-- Civic Technology & Digital Democracy
-- Sports Technology
-
 ## 🚀 Selected Projects
 
 ### 🏀 [ARC — Shoot Correction](https://github.com/Franco-0805/shoot-correction)
@@ -51,6 +38,19 @@ An OSINT research platform focused on the Chinese Communist Party's United Front
 ### 🩺 [KidneyCare AI](https://github.com/Franco-0805/KidneyCare-AI)
 
 An AI-assisted health management platform integrating OCR, computer vision, and large language models to make health information more accessible.
+
+## 🔭 Interests
+
+- Artificial Intelligence & Computer Vision
+- Virtual Reality & Immersive Computing
+- Open-Source Intelligence (OSINT)
+- Computational Social Science
+- Cross-Strait Relations & Taiwan Strait Security
+- CCP United Front Work & Political Influence Operations
+- Political Labeling, Red-Tagging & Partisan Narratives in Taiwan
+- Electoral Modeling & Political Network Analysis
+- Civic Technology & Digital Democracy
+- Sports Technology
 
 ---
 
