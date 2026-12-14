@@ -8,6 +8,13 @@ Beyond software engineering, I'm particularly drawn to computational social scie
 
 I believe in democracy, freedom of expression, and the importance of an informed society. I'm interested in how technology, open data, and independent research can contribute to greater transparency and democratic resilience.
 
+## 🛠️ Tech Stack
+
+- **Languages:** Python, Swift, C#, Java, JavaScript
+- **AI & CV:** PyTorch, YOLO, Core ML, Apple Vision
+- **VR & XR:** Unity, OpenXR
+- **Web & Data:** React, Node.js, FastAPI, SQL
+
 ## 🔭 Interests
 
 - Artificial Intelligence & Computer Vision
@@ -20,13 +27,6 @@ I believe in democracy, freedom of expression, and the importance of an informed
 - Electoral Modeling & Political Network Analysis
 - Civic Technology & Digital Democracy
 - Sports Technology
-
-## 🛠️ Tech Stack
-
-- **Languages:** Python, Swift, C#, Java, JavaScript
-- **AI & CV:** PyTorch, YOLO, Core ML, Apple Vision
-- **VR & XR:** Unity, OpenXR
-- **Web & Data:** React, Node.js, FastAPI, SQL
 
 ## 🚀 Selected Projects
 
